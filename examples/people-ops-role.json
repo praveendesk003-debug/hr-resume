@@ -1,0 +1,9 @@
+{
+  "title": "Director, People Operations",
+  "requirements": [
+    {"label": "Build scalable employee onboarding", "skills": ["onboarding", "process design"]},
+    {"label": "Use workforce analytics and HR systems", "skills": ["people analytics", "HRIS"]},
+    {"label": "Guide employee relations and policy", "skills": ["employee relations", "policy"]},
+    {"label": "Lead global compensation strategy", "skills": ["compensation", "global"]}
+  ]
+}
