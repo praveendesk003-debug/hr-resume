@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    environment:
+      HR_RESUME_DB: /data/hr-resume.sqlite3
+      MAX_PROFILE_BYTES: ${MAX_PROFILE_BYTES:-1000000}
+    ports: ["8000:8000"]
+    volumes: ["hr-resume-data:/data"]
+    restart: unless-stopped
+volumes:
+  hr-resume-data:
